@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rotina capilar possível para a vida real">
+  <meta name="theme-color" content="#FB7185">
+  <title>CRONO - Rotina Capilar</title>
+  
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="/manifest.json">
+  
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/icons/icon-512.png">
+  <link rel="apple-touch-icon" href="/icons/icon-192.png">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🌸 CRONO</h1>
+      <p class="subtitle">Rotina capilar possível para a vida real</p>
+    </header>
+
+    <main>
+      <section class="cronograma-section">
+        <h2>Cronograma Capilar</h2>
+        <p class="info">Organize sua rotina de cuidados com os cabelos</p>
+        
+        <div class="schedule-grid">
+          <div class="schedule-card hidratacao">
+            <div class="card-icon">💧</div>
+            <h3>Hidratação</h3>
+            <p>Reposição de água nos fios</p>
+            <button class="btn-action" data-type="hidratacao">Marcar</button>
+          </div>
+
+          <div class="schedule-card nutricao">
+            <div class="card-icon">🥥</div>
+            <h3>Nutrição</h3>
+            <p>Reposição de lipídios</p>
+            <button class="btn-action" data-type="nutricao">Marcar</button>
+          </div>
+
+          <div class="schedule-card reconstrucao">
+            <div class="card-icon">💪</div>
+            <h3>Reconstrução</h3>
+            <p>Reposição de proteínas</p>
+            <button class="btn-action" data-type="reconstrucao">Marcar</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="history-section">
+        <h2>Histórico</h2>
+        <div id="history-list" class="history-list">
+          <p class="empty-message">Nenhum tratamento registrado ainda</p>
+        </div>
+      </section>
+
+      <section class="info-section">
+        <h2>Sobre o Cronograma Capilar</h2>
+        <div class="info-cards">
+          <div class="info-card">
+            <h3>📅 O que é?</h3>
+            <p>Um método de cuidado capilar que alterna entre hidratação, nutrição e reconstrução para manter os cabelos saudáveis.</p>
+          </div>
+          <div class="info-card">
+            <h3>⏰ Como funciona?</h3>
+            <p>Cada etapa deve ser feita em dias alternados, respeitando as necessidades do seu cabelo.</p>
+          </div>
+          <div class="info-card">
+            <h3>✨ Benefícios</h3>
+            <p>Cabelos mais hidratados, nutridos, fortes e com menos quebra e ressecamento.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>💖 CRONO - Seu cronograma capilar</p>
+    </footer>
+  </div>
+
+  <!-- Service Worker Registration -->
+  <script src="/app.js"></script>
+</body>
+</html>
